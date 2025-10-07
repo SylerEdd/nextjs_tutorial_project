@@ -11,7 +11,7 @@ export default function HotelBlock({ id, name, capacity }) {
     <div>
       <h2>{name}</h2>
       <p>{capacity}</p>
-      <Image src={id} width={300} height={300} loader={imageLoader} />
+      <Image src={id} width={400} height={300} loader={imageLoader} />
     </div>
   );
 }
